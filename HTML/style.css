@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        p {
+            color: #333;
+            text-align: justify;
+        }
+        #paragraph {
+            text-align: center;
+            color: red;
+        }
+    </style>
+    <title>My Page</title>
+</head>
+<body>
+    <p id="paragraph">This is a paragraph.</p>
+    <ul>
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+    </ul>
+</body>
+</html>
