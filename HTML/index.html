@@ -1,28 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<style>
-  table, th, td {
-    border: 1px solid black;
-    border-collapse: collapse;
-  }
-  .city {
-    background-color: lightblue;
-    color:lightcoral;
-    border: 2px solid white;
-    margin: 10px;
-    padding: 10px;
-  }
-</style>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    table,
+    th,
+    td {
+      border: 1px solid black;
+      border-collapse: collapse;
+    }
+
+    .city {
+      background-color: lightblue;
+      color: lightcoral;
+      border: 2px solid white;
+      margin: 10px;
+      padding: 10px;
+    }
+  </style>
+
   <title>Branjo House</title>
   <style>
-    body{
-      background-color:  gold; 
+    body {
+      background-color: gold;
     }
   </style>
 </head>
+
 <body>
   <h1 class="city">Welcome to Branjo House</h1>
   <h2>House</h2>
@@ -44,73 +52,60 @@
     <li><a href="contact.html" target="_blank">Contact</a></li>
     <li><a href="bookings.html" target="_blank">Bookings</a></li>
   </ol>
-</body>
-</html>
-<table style="width:100%; background-color: rgb(220, 140, 320);">
-  <tr style="background-color: aqua;">
-    <th>Booking ID</th>
-    <th>Customer Name</th>
-    <th>Check-in Date</th>
-    <th>Check-out Date</th>
-    <th>Email</th>
-  </tr>
-  <tr>
-    <td>1</td>
-    <td>John Doe</td>
-    <td>2023-07-01</td>
-    <td>2023-07-05</td>
-    <td>johndo3@gmail.com</td>
-  </tr>
-  <tr>
-    <td>2</td>
-    <td>Jane Smith</td>
-    <td>2023-07-10</td>
-    <td>2023-07-15</td>
-    <td>janesmith123@gmail.com</td>
-  </tr>
-  <!-- Add more rows as needed -->
-   <tr>
-    <td>3</td>
-    <td>Michael Johnson</td>
-    <td>2023-07-20</td>
-    <td>2023-07-25</td>
-    <td>michaeljohnson789@gmail.com</td>
-   </tr>
-   <tr>
-    <td>4</td>
-    <td>Emily Davis</td>
-    <td>2023-08-01</td>
-    <td>2023-08-05</td>
-    <td>emilydavis456@gmail.com</td>
-   </tr>
-</table>
-<audio controls muted autoplay loop loading="lazy">
-    <source src="audio.mp3" type="audio/mp3"> 
+  <table style="width:100%; background-color: rgb(220, 140, 320);">
+    <tr style="background-color: aqua;">
+      <th>Booking ID</th>
+      <th>Customer Name</th>
+      <th>Check-in Date</th>
+      <th>Check-out Date</th>
+      <th>Email</th>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>John Doe</td>
+      <td>2023-07-01</td>
+      <td>2023-07-05</td>
+      <td>johndo3@gmail.com</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Jane Smith</td>
+      <td>2023-07-10</td>
+      <td>2023-07-15</td>
+      <td>janesmith123@gmail.com</td>
+    </tr>
+    <!-- Add more rows as needed -->
+    <tr>
+      <td>3</td>
+      <td>Michael Johnson</td>
+      <td>2023-07-20</td>
+      <td>2023-07-25</td>
+      <td>michaeljohnson789@gmail.com</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Emily Davis</td>
+      <td>2023-08-01</td>
+      <td>2023-08-05</td>
+      <td>emilydavis456@gmail.com</td>
+    </tr>
+  </table>
+  <audio controls muted autoplay loop loading="lazy">
+    <source src="audio.mp3" type="audio/mp3">
     Your browser does not support the audio element.
-   </audio>
-   <video controls height="400" loop muted poster="">
+  </audio>
+  <video controls height="400" loop muted poster="">
     <source src="C:\Users\chim3\OneDrive\Pictures\Camera Roll\VID-20241208-WA0000.mp4" type="video/mp4">
     <source src="video2.mp4" type="video/mp4">
     <source src="video3.mp4" type="video/mp4">
-   </video>
-   <iframe
-   width="560" 
-   height="315" 
-   src="https://www.youtube.com/embed/7tYeyRDYAGU?si=tb20FR51YQ1apgj4" 
-   title="YouTube video player" 
-   frameborder="0" 
-   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-   referrerpolicy="strict-origin-when-cross-origin" 
-   allowfullscreen
-   ></iframe>
-   <iframe
-   src="https://en.wikipedia.org/wiki/Airbnb"
-   frameborder="0"
-   height="500"
-   width="400"
-   ></iframe>
+  </video>
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/7tYeyRDYAGU?si=tb20FR51YQ1apgj4"
+    title="YouTube video player" frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe src="https://en.wikipedia.org/wiki/Airbnb" frameborder="0" height="500" width="400"></iframe>
 
-   <form>
+  <form>
     <h3>Signup Form</h3>
     <label for="">Name</label>
     <input type="text" placeholder="Type Your Name here" id="name" required />
@@ -122,4 +117,35 @@
     <input type="password" placeholder="Type Your Password here" id="password" required />
     <!--button type="submit">Submit</button-->
     <input type="Submit">
-   </form>
+  </form>
+  <div>
+    <h5>Purchases</h5>
+    <h6>Bookings</h6>
+    <section>
+      <h5>payment</h5>
+      <div>
+        <h5>sections</h5>
+      </div>
+    </section>
+  </div>
+  <div class="boxes">
+    <div>1</div>
+    <div>2</div>
+    <div>3</div>
+    <div>4</div>
+    <div>5</div>
+    <div>6</div>
+  </div>
+  <div class="country card">
+    <img src="download.png" alt="Iceland" width="100">
+    <div class="card-content">
+      <h2><b>Iceland</b></h2>
+      <p><strong>Capital:</strong> Reykjavik</p>
+      <p><strong>Population:</strong> 364,134</p>
+      <p><strong>Language:</strong> Icelandic</p>
+      <p><strong>Currency:</strong> Icelandic króna (ISK)</p>
+      <p><strong>Famous For:</strong> Stunning landscapes, glaciers, volcanoes, and the Northern Lights.</p>
+    </div>
+  </div>
+</body>
+</html>

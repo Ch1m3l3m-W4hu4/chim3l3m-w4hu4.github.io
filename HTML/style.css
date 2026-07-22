@@ -1,27 +1,150 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-        }
-        p {
-            color: #333;
-            text-align: justify;
-        }
-        #paragraph {
-            text-align: center;
-            color: red;
-        }
-    </style>
-    <title>My Page</title>
-</head>
-<body>
-    <p id="paragraph">This is a paragraph.</p>
-    <ul>
-        <li>Item 1</li>
-        <li>Item 2</li>
-        <li>Item 3</li>
-    </ul>
-</body>
-</html>
+body {
+  font-family: Arial, sans-serif;
+}
+p {
+  color: #333;
+  text-align: justify;
+}
+#paragraph {
+  text-align: center;
+  color: red;
+}
+h1 {
+  font-size: 2em;
+  color: #000;
+}
+div {
+  margin: 20px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  background-color: #f9f9f9;
+  opacity: 0.9;
+}
+/* Additional styles can be added below */
+
+/* unvisited link */
+a:link {
+  color: blue;
+  text-decoration: none;
+}
+/* visited link */
+a:visited {
+  color: purple;
+}
+/* mouse over link */
+a:hover {
+  color: red;
+  text-decoration: underline;
+}
+/* selected link */
+a:active {
+  color: yellow;
+}
+p:first-child{
+    color: blue;
+}
+.boxes > div:nth-child(1) {
+  background-color: red;
+  /* margin-top: 3rem;
+  margin-right: 5rem;
+  margin-bottom: 3rem;
+  margin-left: 5rem; */
+
+  margin: 3rem 5rem 3rem 5rem;
+  margin: 3rem 5rem;
+  margin: 5rem;
+  height: 140px;
+
+ /* border-width: 10px;
+  border-style: solid;
+  border-color: chartreuse; 
+
+  border: :10px solid chartreuse;
+
+  border-radius: 50% 10% 30% 40%; 
+  
+  border-top-left-radius: 50; */
+}
+.boxes > div:nth-child(2) {
+  background-color: darkturquoise;
+  
+  margin: 3rem 5rem 3rem 5rem;
+  margin: 3rem 5rem;
+  margin: 5rem;
+  height: 140px;
+}
+.boxes > div:nth-child(3) {
+  background-color: blueviolet;
+  
+  margin: 3rem 5rem 3rem 5rem;
+  margin: 3rem 5rem;
+  margin: 5rem;
+  height: 140px;
+}
+.boxes > div:nth-child(4) {
+  background-color: blue;
+  
+  margin: 3rem 5rem 3rem 5rem;
+  margin: 3rem 5rem;
+  margin: 5rem;
+  height: 140px;
+}
+.boxes > div:nth-child(5) {
+  background-color: yellow;
+  
+  margin: 3rem 5rem 3rem 5rem;
+  margin: 3rem 5rem;
+  margin: 5rem;
+  height: 140px;
+}
+.boxes > div:nth-child(6) {
+  background-color: yellowgreen;
+  
+  margin: 3rem 5rem 3rem 5rem;
+  margin: 3rem 5rem;
+  margin: 5rem;
+  height: 140px;
+}
+.boxes {
+  display:flex;
+   margin-right: 20px;  
+   background-color: aqua; 
+   justify-content: center;
+   align-items: stretch ; 
+   height: 50vh;
+}
+.boxes > div {
+  margin-right: 20px;
+}
+.country-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 200px;
+  height: 300px;
+  margin: 10px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  overflow: hidden;
+}
+.country-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  object-fit: cover;
+}
+.card-content {
+  text-align: center;
+  padding: 15px;
+}
+.card-content h2 {
+  font-size: 1.5em;
+  margin-bottom: 10px;
+  color: blue;
+}
